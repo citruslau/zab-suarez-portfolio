@@ -1,0 +1,250 @@
+[
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/apple-touch-icon.png",
+    "source_bytes": 6236,
+    "path": "assets/images/apple-touch-icon.png",
+    "bytes": 6236
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/card.jpg",
+    "source_bytes": 61525,
+    "width": 1280,
+    "height": 800,
+    "path": "assets/images/card.webp",
+    "bytes": 41838
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/favicon.png",
+    "source_bytes": 1468,
+    "path": "assets/images/favicon.png",
+    "bytes": 1468
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery01/3e2887c4.jpg",
+    "source_bytes": 57559,
+    "width": 599,
+    "height": 900,
+    "path": "assets/images/gallery01/3e2887c4.webp",
+    "bytes": 38804
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery01/3e2887c4_original.jpg",
+    "source_bytes": 104122,
+    "width": 853,
+    "height": 1280,
+    "path": "assets/images/gallery01/3e2887c4_original.webp",
+    "bytes": 74534
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery01/6d61c310.jpg",
+    "source_bytes": 51364,
+    "width": 599,
+    "height": 900,
+    "path": "assets/images/gallery01/6d61c310.webp",
+    "bytes": 33254
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery01/6d61c310_original.jpg",
+    "source_bytes": 98510,
+    "width": 853,
+    "height": 1280,
+    "path": "assets/images/gallery01/6d61c310_original.webp",
+    "bytes": 65752
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/b3de2e03.jpg",
+    "source_bytes": 171487,
+    "width": 900,
+    "height": 900,
+    "path": "assets/images/gallery03/b3de2e03.webp",
+    "bytes": 195320
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/b3de2e03_original.jpg",
+    "source_bytes": 212130,
+    "width": 1080,
+    "height": 1080,
+    "path": "assets/images/gallery03/b3de2e03_original.webp",
+    "bytes": 250970
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/cd4178a0.jpg",
+    "source_bytes": 84632,
+    "width": 900,
+    "height": 900,
+    "path": "assets/images/gallery03/cd4178a0.webp",
+    "bytes": 76578
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/cd4178a0_original.jpg",
+    "source_bytes": 236414,
+    "width": 2048,
+    "height": 2048,
+    "path": "assets/images/gallery03/cd4178a0_original.webp",
+    "bytes": 206620
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/ee6aa2a7.jpg",
+    "source_bytes": 184909,
+    "width": 900,
+    "height": 900,
+    "path": "assets/images/gallery03/ee6aa2a7.webp",
+    "bytes": 231558
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/ee6aa2a7_original.jpg",
+    "source_bytes": 628033,
+    "width": 2048,
+    "height": 2048,
+    "path": "assets/images/gallery03/ee6aa2a7_original.webp",
+    "bytes": 853178
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/f30b6920.jpg",
+    "source_bytes": 118831,
+    "width": 900,
+    "height": 900,
+    "path": "assets/images/gallery03/f30b6920.webp",
+    "bytes": 111142
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/f30b6920_original.jpg",
+    "source_bytes": 121012,
+    "width": 960,
+    "height": 960,
+    "path": "assets/images/gallery03/f30b6920_original.webp",
+    "bytes": 114658
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/08427e78.jpg",
+    "source_bytes": 60016,
+    "width": 1174,
+    "height": 689,
+    "path": "assets/images/gallery05/08427e78.webp",
+    "bytes": 35446
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/08427e78_original.jpg",
+    "source_bytes": 60016,
+    "width": 1174,
+    "height": 689,
+    "path": "assets/images/gallery05/08427e78_original.webp",
+    "bytes": 35446
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/1ed7e6a5.jpg",
+    "source_bytes": 124216,
+    "width": 675,
+    "height": 900,
+    "path": "assets/images/gallery05/1ed7e6a5.webp",
+    "bytes": 94956
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/1ed7e6a5_original.jpg",
+    "source_bytes": 216464,
+    "width": 960,
+    "height": 1280,
+    "path": "assets/images/gallery05/1ed7e6a5_original.webp",
+    "bytes": 165600
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/20738e9d.jpg",
+    "source_bytes": 146746,
+    "width": 1280,
+    "height": 853,
+    "path": "assets/images/gallery05/20738e9d.webp",
+    "bytes": 116628
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/20738e9d_original.jpg",
+    "source_bytes": 146746,
+    "width": 1280,
+    "height": 853,
+    "path": "assets/images/gallery05/20738e9d_original.webp",
+    "bytes": 116628
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/528a1264.jpg",
+    "source_bytes": 51923,
+    "width": 600,
+    "height": 900,
+    "path": "assets/images/gallery05/528a1264.webp",
+    "bytes": 38814
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/528a1264_original.jpg",
+    "source_bytes": 228376,
+    "width": 1280,
+    "height": 1920,
+    "path": "assets/images/gallery05/528a1264_original.webp",
+    "bytes": 193524
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/865e5892.jpg",
+    "source_bytes": 132182,
+    "width": 1349,
+    "height": 900,
+    "path": "assets/images/gallery05/865e5892.webp",
+    "bytes": 85998
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/865e5892_original.jpg",
+    "source_bytes": 133812,
+    "width": 1375,
+    "height": 917,
+    "path": "assets/images/gallery05/865e5892_original.webp",
+    "bytes": 87280
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/da6d9fc4.jpg",
+    "source_bytes": 67877,
+    "width": 1280,
+    "height": 853,
+    "path": "assets/images/gallery05/da6d9fc4.webp",
+    "bytes": 37346
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/da6d9fc4_original.jpg",
+    "source_bytes": 67877,
+    "width": 1280,
+    "height": 853,
+    "path": "assets/images/gallery05/da6d9fc4_original.webp",
+    "bytes": 37346
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/images/image01.jpg",
+    "source_bytes": 99074,
+    "width": 1280,
+    "height": 718,
+    "path": "assets/images/image01.webp",
+    "bytes": 77046
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/videos/video01.mp4",
+    "source_bytes": 2083429,
+    "path": "assets/videos/video01.mp4",
+    "bytes": 2083429
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/videos/video01_thumbnail.jpg",
+    "source_bytes": 680222,
+    "width": 1179,
+    "height": 660,
+    "path": "assets/videos/video01_thumbnail.webp",
+    "bytes": 151774
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/videos/video02.mp4",
+    "source_bytes": 1968047,
+    "path": "assets/videos/video02.mp4",
+    "bytes": 1968047
+  },
+  {
+    "source": "https://zabsuarez.carrd.co/assets/videos/video02_thumbnail.jpg",
+    "source_bytes": 867740,
+    "width": 1920,
+    "height": 1080,
+    "path": "assets/videos/video02_thumbnail.webp",
+    "bytes": 90244
+  }
+]

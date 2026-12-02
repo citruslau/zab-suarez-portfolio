@@ -1,0 +1,74 @@
+/* Accessibility and migration additions; source layout stays in styles.css. */
+:root {
+  --viewport-height: 100svh;
+  --site-language-direction: ltr;
+}
+
+.js-loading .site-main {
+  opacity: 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid #e8e5dc;
+  outline-offset: 5px;
+}
+
+.site-footer {
+  color: rgba(232, 229, 220, 0.7);
+  font:
+    400 0.85rem/1.6 Inter,
+    sans-serif;
+  text-align: center;
+  margin-top: 3rem !important;
+}
+
+.gallery-component-modal button {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+}
+
+.gallery-component-modal .load-error {
+  color: #e8e5dc;
+  font:
+    400 1rem/1.6 Inter,
+    sans-serif;
+  padding: 1rem;
+  text-align: center;
+}
+
+.video-component .thumbnail {
+  cursor: pointer;
+}
+.video-component .playback-error {
+  color: #e8e5dc;
+  display: block;
+  font:
+    400 0.85rem/1.5 Inter,
+    sans-serif;
+  padding-top: 0.75rem;
+}
+
+.motion-fallback .site-main,
+.motion-fallback [data-reveal] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+  .image-component.instance-1 > .frame:hover {
+    transform: none;
+  }
+}
