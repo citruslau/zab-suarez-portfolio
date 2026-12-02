@@ -164,11 +164,14 @@ button:focus-visible,
   transform: translateY(-100%);
 }
 .site-footer {
-  padding: 40px 12px 28px;
-  text-align: center;
-  width: 100%;
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  max-width: calc(100% - 40px);
+  padding: 0;
+  text-align: right;
   font:
-    400 14px/1.5 Switzer,
+    400 12px/1.5 Switzer,
     sans-serif;
   color: #132a13;
 }
