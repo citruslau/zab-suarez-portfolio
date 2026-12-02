@@ -1,71 +1,130 @@
 @font-face {
-  font-family: "Beth Ellen";
+  font-family: "Homemade Apple";
+  src: url("assets/fonts/ae4b17d39e93d228.woff2");
   font-style: normal;
   font-weight: 400;
-  font-display: swap;
-  src: url(assets/fonts/9ccd07324785e1ee.woff2) format("woff2");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
-    U+2215, U+FEFF, U+FFFD;
 }
 
 @font-face {
-  font-family: "Inter";
-  font-style: normal;
-  font-weight: 300;
+  font-family: "Zalando Sans";
+  src: url("assets/fonts/c05f9b9fae8754a0.woff2");
   font-display: swap;
-  src: url(assets/fonts/3100e775e8616cd2.woff2) format("woff2");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
-    U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: "Inter";
   font-style: normal;
   font-weight: 400;
-  font-display: swap;
-  src: url(assets/fonts/3100e775e8616cd2.woff2) format("woff2");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
-    U+2215, U+FEFF, U+FFFD;
 }
 
 @font-face {
-  font-family: "Inter";
+  font-family: "Zalando Sans";
+  src: url("assets/fonts/2a6ed50972528f3d.woff2");
+  font-display: swap;
   font-style: normal;
   font-weight: 700;
-  font-display: swap;
-  src: url(assets/fonts/3100e775e8616cd2.woff2) format("woff2");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
-    U+2215, U+FEFF, U+FFFD;
 }
 
 @font-face {
-  font-family: "Inter";
-  font-style: normal;
-  font-weight: 900;
+  font-family: "Zalando Sans";
+  src: url("assets/fonts/1668a2273f3eb58d.woff2");
   font-display: swap;
-  src: url(assets/fonts/3100e775e8616cd2.woff2) format("woff2");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
-    U+2215, U+FEFF, U+FFFD;
+  font-style: italic;
+  font-weight: 700;
 }
 
 @font-face {
-  font-family: "Lato";
+  font-family: "Zalando Sans";
+  src: url("assets/fonts/f7b40e2bd2192539.woff2");
+  font-display: swap;
+  font-style: italic;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Gambarino";
+  src: url("assets/fonts/73b51a4e355f266d.woff2");
+  font-display: swap;
   font-style: normal;
   font-weight: 400;
+}
+
+@font-face {
+  font-family: "Switzer";
+  src: url("assets/fonts/7393d1abac009ede.woff2");
   font-display: swap;
-  src: url(assets/fonts/918b7dc3e2e2d015.woff2) format("woff2");
-  unicode-range:
-    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
-    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
-    U+2215, U+FEFF, U+FFFD;
+  font-style: normal;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Switzer";
+  src: url("assets/fonts/7aecbe035c1e311e.woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Switzer";
+  src: url("assets/fonts/0e11e659d3748263.woff2");
+  font-display: swap;
+  font-style: italic;
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Switzer";
+  src: url("assets/fonts/d6e9293205708691.woff2");
+  font-display: swap;
+  font-style: italic;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Switzer";
+  src: url("assets/fonts/ddd9595560c35725.woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Switzer";
+  src: url("assets/fonts/bd2269f50517a24d.woff2");
+  font-display: swap;
+  font-style: italic;
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Zalando Sans Placeholder";
+  src: local("Arial");
+  ascent-override: 91.85%;
+  descent-override: 23.82%;
+  line-gap-override: 0%;
+  size-adjust: 104.95%;
+}
+
+@font-face {
+  font-family: "Gambarino Placeholder";
+  src: local("Times New Roman");
+  ascent-override: 104.23%;
+  descent-override: 29.92%;
+  line-gap-override: 9.65%;
+  size-adjust: 103.62%;
+}
+
+@font-face {
+  font-family: "Inter Placeholder";
+  src: local("Arial");
+  ascent-override: 89.79%;
+  descent-override: 22.36%;
+  line-gap-override: 0%;
+  size-adjust: 107.89%;
+}
+
+@font-face {
+  font-family: "Switzer Placeholder";
+  src: local("Arial");
+  ascent-override: 96.67%;
+  descent-override: 24.66%;
+  line-gap-override: 8.88%;
+  size-adjust: 101.38%;
 }

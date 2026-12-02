@@ -1,58 +1,63 @@
 # Zab Suarez portfolio
 
-A static migration of Zab Suarez's client-authorized Carrd portfolio for GitHub Pages. The original content, responsive layout, galleries, videos, hover effects, loading spinner, and reveal animations are preserved. The footer adds the requested 2026 copyright, and the WhatsApp icon opens WhatsApp.
+A self-contained static replica of [Zab Suarez's updated Framer portfolio](https://zabsuarez.framer.website/), prepared for GitHub Pages with the client's permission to relocate her media. It replaces the older Carrd implementation.
+
+The four pages preserve the source content, typography, project galleries, draggable 3D image ring, image/percentage preloader, grain, cursor, hover effects, and navigation. The approved differences are a readable mobile hero and responsive galleries, removal of the Framer hosting badge, and the copyright footer on every page. The handwritten title also scales to fit tablet screens. Generated HTML intentionally preserves the source text nodes: applying a general HTML formatter can add visible indentation under the source's `white-space: pre` styles. The checks catch this for page headings.
 
 ## Preview
 
-Requires Python 3.12 or newer. No Node.js dependencies or build step are needed.
+Python 3.12 or newer is sufficient; the website needs no dependency install or build.
 
 ```powershell
 python tools/serve.py
 ```
 
-Open [the local portfolio](http://127.0.0.1:4173/zab-suarez-portfolio/). This server exercises the same subpath used by GitHub Pages. Stop it with Ctrl+C.
+Open [the local portfolio](http://127.0.0.1:4173/zab-suarez-portfolio/). The preview exercises the same repository subpath and directory URLs as GitHub Pages. Stop it with Ctrl+C. The server explicitly serves ES modules with a JavaScript content type, including on Windows.
 
 ## Verify
 
+Python 3.12+ and Node.js 24 run the checks without additional packages:
+
 ```powershell
 python -m unittest discover -s tests -v
-node --test tests/lightbox.test.cjs
-node --check public/portfolio.js
+node --test tests/*.test.mjs
 ```
 
-Checks cover local asset paths, WebP file signatures and dimensions, gallery inventory, packaged videos and icons, contact links, and deployment configuration. Node.js 24 runs the lightbox transition regression tests and JavaScript syntax check; it is not needed to serve the portfolio.
+The Python checks cover all four pages, internal links and subpath safety, packaged media, image dimensions, WebP/MP4/WOFF2/PNG signatures, absence of source-host runtime dependencies, and the Pages workflow. JavaScript tests cover loader completion, ring speed and pointer cancellation, reduced motion, menu focus/scroll recovery, and rejected autoplay.
 
-## Publish to GitHub Pages
+## Publish
 
-1. Review the completed site and authorize the push. Suggested commit: `feat(portfolio): recreate Zab Suarez portfolio for GitHub Pages`.
-2. Push or merge the approved implementation to `main` in `citruslau/zab-suarez-portfolio`.
-3. In the GitHub repository, open **Settings → Pages**, and choose **GitHub Actions** as the source.
-4. The **Deploy portfolio to GitHub Pages** workflow validates the files and publishes only `public/`. If necessary, run it manually from the Actions tab after enabling Pages.
-5. Check [the published portfolio](https://citruslau.github.io/zab-suarez-portfolio/), including both video players.
+After Alex authorizes the new commit and push, merge/push to `main`. In the GitHub repository, **Settings → Pages → Build and deployment → Source** must be **GitHub Actions**. The existing workflow validates and publishes only `public/`.
 
-The workflow uses GitHub's built-in token; no custom credentials are required. Publishing from a differently named repository or adding a custom domain requires updating canonical/social URLs in `public/index.html`. Runtime asset URLs are relative.
+Expected address: [citruslau.github.io/zab-suarez-portfolio](https://citruslau.github.io/zab-suarez-portfolio/). Changing the repository name or adding a custom domain requires updating the canonical/social URLs in the page generator and rebuilding the pages. No custom secrets are needed for deployment.
 
-## Files and media
+Proposed commit: `feat(portfolio): replicate updated Framer portfolio`
 
-- `public/index.html`: portfolio content and media order.
-- `public/styles.css`: original layout measurements, colors, typography, gallery presentation, and breakpoints.
-- `public/enhancements.css`: footer, focus indicators, and reduced-motion/fallback behavior.
-- `public/portfolio.js`: loading sequence, scroll reveals, image lightbox, and video activation.
-- `public/assets/`: local WebP images, PNG icons, unchanged MP4 videos, and WOFF2 fonts. Gallery links use the full-resolution WebP versions.
-- `tools/asset-manifest.json`: original media URLs, image dimensions, and before/after file sizes.
+## Content and files
 
-MP4 files load only after a visitor activates their thumbnail. Like the original, playback is muted, inline, looping, and without visible controls. The original PNG favicon and Apple touch icon are retained for browser compatibility. Layout graphics use WebP quality 92 to preserve lettering without the size increase of lossless JPEG conversion; photographs use quality 85. The self-hosted Inter, Lato, and Beth Ellen fonts include their OFL licenses.
+- `public/index.html` and `public/projects/*/index.html`: homepage and three directly addressable project pages.
+- `public/home.css`, `public/projects.css`: captured source layout and responsive styles. Original layout class names are retained for reliable visual comparison.
+- `public/enhancements.css`: native navigation/loading styles, the approved mobile fixes, and accessibility fallbacks.
+- `public/scripts/`: small native modules for motion, ring, navigation, videos, cursor, and page initialization. No Framer or React runtime is shipped.
+- `public/assets/images/`: the 23 unique portfolio images, responsive WebP variants, grain frames, light/dark PNG favicons, and social preview.
+- `public/assets/videos/`: the two unchanged source MP4s.
+- `public/assets/fonts/`: the source WOFF2 faces and license notices for Homemade Apple, Zalando Sans, Gambarino, and Switzer.
+- `tools/asset-manifest.json`: source URLs, image dimensions, file sizes, responsive variants, and ordered ring/loader/gallery collections.
 
-Normal viewing reproduces the original motion. Reduced-motion preferences disable travel and rotation. With JavaScript disabled, content and native lazy-loaded images remain available; gallery links open the full images directly.
+Gallery images are displayed directly, as on the updated reference; the obsolete Carrd lightbox and WhatsApp button are removed. Videos autoplay muted and loop when visible, pause offscreen, and offer a play button if the browser blocks autoplay. Positioned MP4 links remain available without JavaScript or when module loading fails; successful video enhancement hides those links. Reduced motion disables autonomous ring/parallax/reveal movement and the timed preloader; manual ring rotation remains available.
 
-## Reimport media
+Photographs use WebP quality 85; publication designs use quality 92. Originals and responsive sizes remain local. The source generates random monochrome 192px grain at 12fps; the replica packages equivalent lossless WebP frames to avoid generating PNGs continuously. The 0–100 preloader is the source's timed visual sequence, not a byte-download progress indicator.
 
-The committed site is self-contained and never contacts Carrd or Google Fonts at runtime. To refresh media deliberately from the authorized source:
+## Refresh the authorized source
+
+Normal editing/hosting uses the committed static files. To deliberately recapture assets and regenerate the source-derived layout:
 
 ```powershell
-python -m pip install Pillow
+python -m pip install -r tools/requirements.txt
 python tools/import_assets.py
+python tools/build_pages.py
 python -m unittest discover -s tests -v
+node --test tests/*.test.mjs
 ```
 
-The importer updates media, fonts, and the asset manifest; it does not rewrite the portfolio HTML, CSS, or JavaScript. Review changes and update image dimensions if source media changes size. New gallery items require explicit HTML changes. Client media remains the property of its respective owners.
+Source snapshots and download caches live in ignored `.reference/framer/` and are not deployed or committed. The importer stops if the active image inventory changes; review the new source rather than silently omitting media. The generator retains source layout rules, replaces remote references, prepares final gallery proportions before first paint, and emits native local script links. Review visual changes after rebuilding. Font licenses are retained separately in the committed font directory; media remains the property of its respective owners.

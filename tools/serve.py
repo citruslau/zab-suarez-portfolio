@@ -10,6 +10,10 @@ PREFIX = '/zab-suarez-portfolio/'
 
 
 class Handler(SimpleHTTPRequestHandler):
+    # Windows registry mappings may otherwise classify .mjs as text/plain,
+    # which browsers correctly refuse to execute as an ES module.
+    extensions_map = {**SimpleHTTPRequestHandler.extensions_map, '.mjs': 'text/javascript', '.js': 'text/javascript'}
+
     def do_GET(self):
         if self.path == '/':
             self.send_response(302)

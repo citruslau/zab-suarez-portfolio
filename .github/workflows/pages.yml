@@ -32,8 +32,8 @@ jobs:
           node-version: "24"
       - name: Verify interactions and syntax
         run: |
-          node --test tests/lightbox.test.cjs
-          node --check public/portfolio.js
+          node --test tests/*.test.mjs
+          for file in public/scripts/*.mjs; do node --check "$file"; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

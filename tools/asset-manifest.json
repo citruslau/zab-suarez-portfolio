@@ -1,250 +1,814 @@
-[
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/apple-touch-icon.png",
-    "source_bytes": 6236,
-    "path": "assets/images/apple-touch-icon.png",
-    "bytes": 6236
+{
+  "source": "https://zabsuarez.framer.website/",
+  "captured": "2026-12-02",
+  "collections": {
+    "ring": [
+      "1BPeKdFLpUggQ9oQKyD4IewgfUA",
+      "juKVUm8XTIQraO5MfWePrO2P1Y",
+      "oZ6dr8HvFE4IvdeEBOWW7xD4",
+      "gjprGUftYKbPbAhc219aMNYgDU",
+      "Ob8gZQCc1LeJTzq0PDURQpuPI",
+      "Q4ylskrZ5EdDFNjilRvPvuLfc",
+      "7NLdEz52TwghQK3d1cDtz81xCcg"
+    ],
+    "loader": [
+      "7NLdEz52TwghQK3d1cDtz81xCcg",
+      "nIQKmRC3P2ffbiJ8e7JFOzcX6qI",
+      "Q4ylskrZ5EdDFNjilRvPvuLfc",
+      "J64MD0JVIjmO0sP7tL98y9uwS4g",
+      "YFKzUgF18voCUNAj2SXLkQpmPU0",
+      "wPjxraJVLWwux5NY4jSI3upDHdg"
+    ],
+    "layouts": [
+      "Ob8gZQCc1LeJTzq0PDURQpuPI",
+      "HSPP1sCGsMYz0N0eVyb1uvcbs",
+      "oa4W9GqlohKdCMhOIpdiB2CnqwU",
+      "lTK4TAhVqwoFsn5KPcdKZo2JWBI",
+      "eELUNU1LaYltWB7vmGuw1mtr8",
+      "ypnwxSrGywJ41sVi76Xsd8MiA"
+    ],
+    "events": [
+      "gjprGUftYKbPbAhc219aMNYgDU",
+      "jA83w7WRem8TKKkHyR3IEO8OpsI",
+      "Q4ylskrZ5EdDFNjilRvPvuLfc",
+      "1hQsI83UdgmqBNvNexZ2OdoYs",
+      "juKVUm8XTIQraO5MfWePrO2P1Y",
+      "RhGaKgcT2PHcQXQGEZxqserzw"
+    ],
+    "production": [
+      "Wx1NAjTC8TyztiNAa1wqtVBqGg",
+      "PFSYm6qw7nFgv8EkJMQAn6ca7Ko"
+    ]
   },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/card.jpg",
-    "source_bytes": 61525,
-    "width": 1280,
-    "height": 800,
-    "path": "assets/images/card.webp",
-    "bytes": 41838
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/favicon.png",
-    "source_bytes": 1468,
-    "path": "assets/images/favicon.png",
-    "bytes": 1468
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery01/3e2887c4.jpg",
-    "source_bytes": 57559,
-    "width": 599,
-    "height": 900,
-    "path": "assets/images/gallery01/3e2887c4.webp",
-    "bytes": 38804
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery01/3e2887c4_original.jpg",
-    "source_bytes": 104122,
-    "width": 853,
-    "height": 1280,
-    "path": "assets/images/gallery01/3e2887c4_original.webp",
-    "bytes": 74534
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery01/6d61c310.jpg",
-    "source_bytes": 51364,
-    "width": 599,
-    "height": 900,
-    "path": "assets/images/gallery01/6d61c310.webp",
-    "bytes": 33254
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery01/6d61c310_original.jpg",
-    "source_bytes": 98510,
-    "width": 853,
-    "height": 1280,
-    "path": "assets/images/gallery01/6d61c310_original.webp",
-    "bytes": 65752
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/b3de2e03.jpg",
-    "source_bytes": 171487,
-    "width": 900,
-    "height": 900,
-    "path": "assets/images/gallery03/b3de2e03.webp",
-    "bytes": 195320
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/b3de2e03_original.jpg",
-    "source_bytes": 212130,
-    "width": 1080,
-    "height": 1080,
-    "path": "assets/images/gallery03/b3de2e03_original.webp",
-    "bytes": 250970
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/cd4178a0.jpg",
-    "source_bytes": 84632,
-    "width": 900,
-    "height": 900,
-    "path": "assets/images/gallery03/cd4178a0.webp",
-    "bytes": 76578
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/cd4178a0_original.jpg",
-    "source_bytes": 236414,
-    "width": 2048,
-    "height": 2048,
-    "path": "assets/images/gallery03/cd4178a0_original.webp",
-    "bytes": 206620
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/ee6aa2a7.jpg",
-    "source_bytes": 184909,
-    "width": 900,
-    "height": 900,
-    "path": "assets/images/gallery03/ee6aa2a7.webp",
-    "bytes": 231558
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/ee6aa2a7_original.jpg",
-    "source_bytes": 628033,
-    "width": 2048,
-    "height": 2048,
-    "path": "assets/images/gallery03/ee6aa2a7_original.webp",
-    "bytes": 853178
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/f30b6920.jpg",
-    "source_bytes": 118831,
-    "width": 900,
-    "height": 900,
-    "path": "assets/images/gallery03/f30b6920.webp",
-    "bytes": 111142
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery03/f30b6920_original.jpg",
-    "source_bytes": 121012,
-    "width": 960,
-    "height": 960,
-    "path": "assets/images/gallery03/f30b6920_original.webp",
-    "bytes": 114658
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/08427e78.jpg",
-    "source_bytes": 60016,
-    "width": 1174,
-    "height": 689,
-    "path": "assets/images/gallery05/08427e78.webp",
-    "bytes": 35446
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/08427e78_original.jpg",
-    "source_bytes": 60016,
-    "width": 1174,
-    "height": 689,
-    "path": "assets/images/gallery05/08427e78_original.webp",
-    "bytes": 35446
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/1ed7e6a5.jpg",
-    "source_bytes": 124216,
-    "width": 675,
-    "height": 900,
-    "path": "assets/images/gallery05/1ed7e6a5.webp",
-    "bytes": 94956
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/1ed7e6a5_original.jpg",
-    "source_bytes": 216464,
-    "width": 960,
-    "height": 1280,
-    "path": "assets/images/gallery05/1ed7e6a5_original.webp",
-    "bytes": 165600
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/20738e9d.jpg",
-    "source_bytes": 146746,
-    "width": 1280,
-    "height": 853,
-    "path": "assets/images/gallery05/20738e9d.webp",
-    "bytes": 116628
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/20738e9d_original.jpg",
-    "source_bytes": 146746,
-    "width": 1280,
-    "height": 853,
-    "path": "assets/images/gallery05/20738e9d_original.webp",
-    "bytes": 116628
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/528a1264.jpg",
-    "source_bytes": 51923,
-    "width": 600,
-    "height": 900,
-    "path": "assets/images/gallery05/528a1264.webp",
-    "bytes": 38814
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/528a1264_original.jpg",
-    "source_bytes": 228376,
-    "width": 1280,
-    "height": 1920,
-    "path": "assets/images/gallery05/528a1264_original.webp",
-    "bytes": 193524
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/865e5892.jpg",
-    "source_bytes": 132182,
-    "width": 1349,
-    "height": 900,
-    "path": "assets/images/gallery05/865e5892.webp",
-    "bytes": 85998
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/865e5892_original.jpg",
-    "source_bytes": 133812,
-    "width": 1375,
-    "height": 917,
-    "path": "assets/images/gallery05/865e5892_original.webp",
-    "bytes": 87280
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/da6d9fc4.jpg",
-    "source_bytes": 67877,
-    "width": 1280,
-    "height": 853,
-    "path": "assets/images/gallery05/da6d9fc4.webp",
-    "bytes": 37346
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/gallery05/da6d9fc4_original.jpg",
-    "source_bytes": 67877,
-    "width": 1280,
-    "height": 853,
-    "path": "assets/images/gallery05/da6d9fc4_original.webp",
-    "bytes": 37346
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/images/image01.jpg",
-    "source_bytes": 99074,
-    "width": 1280,
-    "height": 718,
-    "path": "assets/images/image01.webp",
-    "bytes": 77046
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/videos/video01.mp4",
-    "source_bytes": 2083429,
-    "path": "assets/videos/video01.mp4",
-    "bytes": 2083429
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/videos/video01_thumbnail.jpg",
-    "source_bytes": 680222,
-    "width": 1179,
-    "height": 660,
-    "path": "assets/videos/video01_thumbnail.webp",
-    "bytes": 151774
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/videos/video02.mp4",
-    "source_bytes": 1968047,
-    "path": "assets/videos/video02.mp4",
-    "bytes": 1968047
-  },
-  {
-    "source": "https://zabsuarez.carrd.co/assets/videos/video02_thumbnail.jpg",
-    "source_bytes": 867740,
-    "width": 1920,
-    "height": 1080,
-    "path": "assets/videos/video02_thumbnail.webp",
-    "bytes": 90244
-  }
-]
+  "assets": [
+    {
+      "id": "7NLdEz52TwghQK3d1cDtz81xCcg",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/7NLdEz52TwghQK3d1cDtz81xCcg.jpg",
+      "path": "assets/images/7NLdEz52TwghQK3d1cDtz81xCcg.webp",
+      "width": 1280,
+      "height": 1920,
+      "source_bytes": 498449,
+      "bytes": 275952,
+      "variants": [
+        {
+          "path": "assets/images/7NLdEz52TwghQK3d1cDtz81xCcg-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 23848
+        },
+        {
+          "path": "assets/images/7NLdEz52TwghQK3d1cDtz81xCcg-960.webp",
+          "width": 960,
+          "height": 1440,
+          "bytes": 123176
+        }
+      ]
+    },
+    {
+      "id": "1BPeKdFLpUggQ9oQKyD4IewgfUA",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/1BPeKdFLpUggQ9oQKyD4IewgfUA.jpg",
+      "path": "assets/images/1BPeKdFLpUggQ9oQKyD4IewgfUA.webp",
+      "width": 1600,
+      "height": 1067,
+      "source_bytes": 312009,
+      "bytes": 172298,
+      "variants": [
+        {
+          "path": "assets/images/1BPeKdFLpUggQ9oQKyD4IewgfUA-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 12370
+        },
+        {
+          "path": "assets/images/1BPeKdFLpUggQ9oQKyD4IewgfUA-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 38424
+        }
+      ]
+    },
+    {
+      "id": "oZ6dr8HvFE4IvdeEBOWW7xD4",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/oZ6dr8HvFE4IvdeEBOWW7xD4.jpg",
+      "path": "assets/images/oZ6dr8HvFE4IvdeEBOWW7xD4.webp",
+      "width": 1280,
+      "height": 853,
+      "source_bytes": 77320,
+      "bytes": 38972,
+      "variants": [
+        {
+          "path": "assets/images/oZ6dr8HvFE4IvdeEBOWW7xD4-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11160
+        },
+        {
+          "path": "assets/images/oZ6dr8HvFE4IvdeEBOWW7xD4-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 26790
+        }
+      ]
+    },
+    {
+      "id": "gM62fUZ5jqAuWsdqz3ICj1fB0Y",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/gM62fUZ5jqAuWsdqz3ICj1fB0Y.jpg",
+      "path": "assets/images/gM62fUZ5jqAuWsdqz3ICj1fB0Y.webp",
+      "width": 853,
+      "height": 569,
+      "source_bytes": 67691,
+      "bytes": 28306,
+      "variants": [
+        {
+          "path": "assets/images/gM62fUZ5jqAuWsdqz3ICj1fB0Y-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 13388
+        }
+      ]
+    },
+    {
+      "id": "v3jevN69gAtnkSVF8FoJv1O5sQ",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/v3jevN69gAtnkSVF8FoJv1O5sQ.jpg",
+      "path": "assets/images/v3jevN69gAtnkSVF8FoJv1O5sQ.webp",
+      "width": 6000,
+      "height": 3368,
+      "source_bytes": 2247067,
+      "bytes": 726554,
+      "variants": [
+        {
+          "path": "assets/images/v3jevN69gAtnkSVF8FoJv1O5sQ-480.webp",
+          "width": 480,
+          "height": 269,
+          "bytes": 18020
+        },
+        {
+          "path": "assets/images/v3jevN69gAtnkSVF8FoJv1O5sQ-960.webp",
+          "width": 960,
+          "height": 539,
+          "bytes": 49876
+        },
+        {
+          "path": "assets/images/v3jevN69gAtnkSVF8FoJv1O5sQ-1600.webp",
+          "width": 1600,
+          "height": 898,
+          "bytes": 104522
+        }
+      ]
+    },
+    {
+      "id": "Ob8gZQCc1LeJTzq0PDURQpuPI",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/Ob8gZQCc1LeJTzq0PDURQpuPI.jpg",
+      "path": "assets/images/Ob8gZQCc1LeJTzq0PDURQpuPI.webp",
+      "width": 2048,
+      "height": 2048,
+      "source_bytes": 554089,
+      "bytes": 836598,
+      "variants": [
+        {
+          "path": "assets/images/Ob8gZQCc1LeJTzq0PDURQpuPI-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 90698
+        },
+        {
+          "path": "assets/images/Ob8gZQCc1LeJTzq0PDURQpuPI-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 281258
+        },
+        {
+          "path": "assets/images/Ob8gZQCc1LeJTzq0PDURQpuPI-1600.webp",
+          "width": 1600,
+          "height": 1600,
+          "bytes": 634984
+        }
+      ]
+    },
+    {
+      "id": "HSPP1sCGsMYz0N0eVyb1uvcbs",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/HSPP1sCGsMYz0N0eVyb1uvcbs.jpg",
+      "path": "assets/images/HSPP1sCGsMYz0N0eVyb1uvcbs.webp",
+      "width": 1080,
+      "height": 1080,
+      "source_bytes": 117990,
+      "bytes": 134222,
+      "variants": [
+        {
+          "path": "assets/images/HSPP1sCGsMYz0N0eVyb1uvcbs-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 43342
+        },
+        {
+          "path": "assets/images/HSPP1sCGsMYz0N0eVyb1uvcbs-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 119866
+        }
+      ]
+    },
+    {
+      "id": "oa4W9GqlohKdCMhOIpdiB2CnqwU",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/oa4W9GqlohKdCMhOIpdiB2CnqwU.jpg",
+      "path": "assets/images/oa4W9GqlohKdCMhOIpdiB2CnqwU.webp",
+      "width": 1080,
+      "height": 1080,
+      "source_bytes": 134687,
+      "bytes": 161186,
+      "variants": [
+        {
+          "path": "assets/images/oa4W9GqlohKdCMhOIpdiB2CnqwU-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 46620
+        },
+        {
+          "path": "assets/images/oa4W9GqlohKdCMhOIpdiB2CnqwU-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 135824
+        }
+      ]
+    },
+    {
+      "id": "lTK4TAhVqwoFsn5KPcdKZo2JWBI",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/lTK4TAhVqwoFsn5KPcdKZo2JWBI.jpg",
+      "path": "assets/images/lTK4TAhVqwoFsn5KPcdKZo2JWBI.webp",
+      "width": 960,
+      "height": 960,
+      "source_bytes": 107844,
+      "bytes": 108660,
+      "variants": [
+        {
+          "path": "assets/images/lTK4TAhVqwoFsn5KPcdKZo2JWBI-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 46678
+        }
+      ]
+    },
+    {
+      "id": "eELUNU1LaYltWB7vmGuw1mtr8",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/eELUNU1LaYltWB7vmGuw1mtr8.jpg",
+      "path": "assets/images/eELUNU1LaYltWB7vmGuw1mtr8.webp",
+      "width": 2048,
+      "height": 2048,
+      "source_bytes": 206769,
+      "bytes": 201750,
+      "variants": [
+        {
+          "path": "assets/images/eELUNU1LaYltWB7vmGuw1mtr8-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 32584
+        },
+        {
+          "path": "assets/images/eELUNU1LaYltWB7vmGuw1mtr8-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 75752
+        },
+        {
+          "path": "assets/images/eELUNU1LaYltWB7vmGuw1mtr8-1600.webp",
+          "width": 1600,
+          "height": 1600,
+          "bytes": 143520
+        }
+      ]
+    },
+    {
+      "id": "ypnwxSrGywJ41sVi76Xsd8MiA",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/ypnwxSrGywJ41sVi76Xsd8MiA.jpg",
+      "path": "assets/images/ypnwxSrGywJ41sVi76Xsd8MiA.webp",
+      "width": 1080,
+      "height": 1080,
+      "source_bytes": 193698,
+      "bytes": 249000,
+      "variants": [
+        {
+          "path": "assets/images/ypnwxSrGywJ41sVi76Xsd8MiA-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 73324
+        },
+        {
+          "path": "assets/images/ypnwxSrGywJ41sVi76Xsd8MiA-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 211972
+        }
+      ]
+    },
+    {
+      "id": "gjprGUftYKbPbAhc219aMNYgDU",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/gjprGUftYKbPbAhc219aMNYgDU.jpg",
+      "path": "assets/images/gjprGUftYKbPbAhc219aMNYgDU.webp",
+      "width": 1375,
+      "height": 917,
+      "source_bytes": 149924,
+      "bytes": 86630,
+      "variants": [
+        {
+          "path": "assets/images/gjprGUftYKbPbAhc219aMNYgDU-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 21602
+        },
+        {
+          "path": "assets/images/gjprGUftYKbPbAhc219aMNYgDU-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 53480
+        }
+      ]
+    },
+    {
+      "id": "jA83w7WRem8TKKkHyR3IEO8OpsI",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/jA83w7WRem8TKKkHyR3IEO8OpsI.jpg",
+      "path": "assets/images/jA83w7WRem8TKKkHyR3IEO8OpsI.webp",
+      "width": 1174,
+      "height": 689,
+      "source_bytes": 89130,
+      "bytes": 34226,
+      "variants": [
+        {
+          "path": "assets/images/jA83w7WRem8TKKkHyR3IEO8OpsI-480.webp",
+          "width": 480,
+          "height": 282,
+          "bytes": 11640
+        },
+        {
+          "path": "assets/images/jA83w7WRem8TKKkHyR3IEO8OpsI-960.webp",
+          "width": 960,
+          "height": 563,
+          "bytes": 25694
+        }
+      ]
+    },
+    {
+      "id": "Q4ylskrZ5EdDFNjilRvPvuLfc",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/Q4ylskrZ5EdDFNjilRvPvuLfc.jpg",
+      "path": "assets/images/Q4ylskrZ5EdDFNjilRvPvuLfc.webp",
+      "width": 1280,
+      "height": 1920,
+      "source_bytes": 451798,
+      "bytes": 242362,
+      "variants": [
+        {
+          "path": "assets/images/Q4ylskrZ5EdDFNjilRvPvuLfc-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 25334
+        },
+        {
+          "path": "assets/images/Q4ylskrZ5EdDFNjilRvPvuLfc-960.webp",
+          "width": 960,
+          "height": 1440,
+          "bytes": 110648
+        }
+      ]
+    },
+    {
+      "id": "1hQsI83UdgmqBNvNexZ2OdoYs",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/1hQsI83UdgmqBNvNexZ2OdoYs.jpg",
+      "path": "assets/images/1hQsI83UdgmqBNvNexZ2OdoYs.webp",
+      "width": 960,
+      "height": 1280,
+      "source_bytes": 213085,
+      "bytes": 144040,
+      "variants": [
+        {
+          "path": "assets/images/1hQsI83UdgmqBNvNexZ2OdoYs-480.webp",
+          "width": 480,
+          "height": 640,
+          "bytes": 59166
+        }
+      ]
+    },
+    {
+      "id": "juKVUm8XTIQraO5MfWePrO2P1Y",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/juKVUm8XTIQraO5MfWePrO2P1Y.jpg",
+      "path": "assets/images/juKVUm8XTIQraO5MfWePrO2P1Y.webp",
+      "width": 1280,
+      "height": 853,
+      "source_bytes": 71980,
+      "bytes": 34204,
+      "variants": [
+        {
+          "path": "assets/images/juKVUm8XTIQraO5MfWePrO2P1Y-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 10268
+        },
+        {
+          "path": "assets/images/juKVUm8XTIQraO5MfWePrO2P1Y-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 24202
+        }
+      ]
+    },
+    {
+      "id": "RhGaKgcT2PHcQXQGEZxqserzw",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/RhGaKgcT2PHcQXQGEZxqserzw.jpg",
+      "path": "assets/images/RhGaKgcT2PHcQXQGEZxqserzw.webp",
+      "width": 1280,
+      "height": 853,
+      "source_bytes": 161134,
+      "bytes": 100338,
+      "variants": [
+        {
+          "path": "assets/images/RhGaKgcT2PHcQXQGEZxqserzw-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 25988
+        },
+        {
+          "path": "assets/images/RhGaKgcT2PHcQXQGEZxqserzw-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 69012
+        }
+      ]
+    },
+    {
+      "id": "Wx1NAjTC8TyztiNAa1wqtVBqGg",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/Wx1NAjTC8TyztiNAa1wqtVBqGg.jpg",
+      "path": "assets/images/Wx1NAjTC8TyztiNAa1wqtVBqGg.webp",
+      "width": 853,
+      "height": 1280,
+      "source_bytes": 110079,
+      "bytes": 52376,
+      "variants": [
+        {
+          "path": "assets/images/Wx1NAjTC8TyztiNAa1wqtVBqGg-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 22736
+        }
+      ]
+    },
+    {
+      "id": "PFSYm6qw7nFgv8EkJMQAn6ca7Ko",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/PFSYm6qw7nFgv8EkJMQAn6ca7Ko.jpg",
+      "path": "assets/images/PFSYm6qw7nFgv8EkJMQAn6ca7Ko.webp",
+      "width": 853,
+      "height": 1280,
+      "source_bytes": 123076,
+      "bytes": 61452,
+      "variants": [
+        {
+          "path": "assets/images/PFSYm6qw7nFgv8EkJMQAn6ca7Ko-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 24366
+        }
+      ]
+    },
+    {
+      "id": "nIQKmRC3P2ffbiJ8e7JFOzcX6qI",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/nIQKmRC3P2ffbiJ8e7JFOzcX6qI.jpg",
+      "path": "assets/images/nIQKmRC3P2ffbiJ8e7JFOzcX6qI.webp",
+      "width": 1067,
+      "height": 1600,
+      "source_bytes": 264629,
+      "bytes": 123752,
+      "variants": [
+        {
+          "path": "assets/images/nIQKmRC3P2ffbiJ8e7JFOzcX6qI-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 36280
+        },
+        {
+          "path": "assets/images/nIQKmRC3P2ffbiJ8e7JFOzcX6qI-960.webp",
+          "width": 960,
+          "height": 1440,
+          "bytes": 96170
+        }
+      ]
+    },
+    {
+      "id": "J64MD0JVIjmO0sP7tL98y9uwS4g",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/J64MD0JVIjmO0sP7tL98y9uwS4g.jpg",
+      "path": "assets/images/J64MD0JVIjmO0sP7tL98y9uwS4g.webp",
+      "width": 1067,
+      "height": 1600,
+      "source_bytes": 408348,
+      "bytes": 274118,
+      "variants": [
+        {
+          "path": "assets/images/J64MD0JVIjmO0sP7tL98y9uwS4g-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 45698
+        },
+        {
+          "path": "assets/images/J64MD0JVIjmO0sP7tL98y9uwS4g-960.webp",
+          "width": 960,
+          "height": 1440,
+          "bytes": 203908
+        }
+      ]
+    },
+    {
+      "id": "YFKzUgF18voCUNAj2SXLkQpmPU0",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/YFKzUgF18voCUNAj2SXLkQpmPU0.jpg",
+      "path": "assets/images/YFKzUgF18voCUNAj2SXLkQpmPU0.webp",
+      "width": 1280,
+      "height": 853,
+      "source_bytes": 208032,
+      "bytes": 141448,
+      "variants": [
+        {
+          "path": "assets/images/YFKzUgF18voCUNAj2SXLkQpmPU0-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 38444
+        },
+        {
+          "path": "assets/images/YFKzUgF18voCUNAj2SXLkQpmPU0-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 98836
+        }
+      ]
+    },
+    {
+      "id": "wPjxraJVLWwux5NY4jSI3upDHdg",
+      "kind": "image",
+      "source": "https://framerusercontent.com/images/wPjxraJVLWwux5NY4jSI3upDHdg.jpg",
+      "path": "assets/images/wPjxraJVLWwux5NY4jSI3upDHdg.webp",
+      "width": 1067,
+      "height": 1600,
+      "source_bytes": 458389,
+      "bytes": 305292,
+      "variants": [
+        {
+          "path": "assets/images/wPjxraJVLWwux5NY4jSI3upDHdg-480.webp",
+          "width": 480,
+          "height": 720,
+          "bytes": 67014
+        },
+        {
+          "path": "assets/images/wPjxraJVLWwux5NY4jSI3upDHdg-960.webp",
+          "width": 960,
+          "height": 1440,
+          "bytes": 230326
+        }
+      ]
+    },
+    {
+      "id": "favicon-light",
+      "kind": "favicon",
+      "source": "https://framerusercontent.com/images/SvI5ONHWmPcifnrCwRtpjSqTRA.png",
+      "path": "assets/images/favicon-light.png",
+      "bytes": 7670
+    },
+    {
+      "id": "favicon-dark",
+      "kind": "favicon",
+      "source": "https://framerusercontent.com/images/6YcJHphwAMmtARXccm5yUxsqafA.png",
+      "path": "assets/images/favicon-dark.png",
+      "bytes": 7670
+    },
+    {
+      "id": "social",
+      "kind": "social",
+      "source": "https://framerusercontent.com/images/Bz9Ap5PrDspxhEL4QAMndYl9G4.png",
+      "path": "assets/images/social.webp",
+      "width": 1676,
+      "height": 818,
+      "bytes": 64994
+    },
+    {
+      "id": "3kwvMUZMAoU83KYKOeGBIW6MSQ",
+      "kind": "video",
+      "source": "https://framerusercontent.com/assets/3kwvMUZMAoU83KYKOeGBIW6MSQ.mp4",
+      "path": "assets/videos/project-1.mp4",
+      "bytes": 1968296
+    },
+    {
+      "id": "nxjS8jW2nDT47Xmt299J2nEgSXg",
+      "kind": "video",
+      "source": "https://framerusercontent.com/assets/nxjS8jW2nDT47Xmt299J2nEgSXg.mp4",
+      "path": "assets/videos/project-2.mp4",
+      "bytes": 2083678
+    },
+    {
+      "id": "ae4b17d39e93d228",
+      "kind": "font",
+      "source": "https://fonts.gstatic.com/s/homemadeapple/v24/Qw3EZQFXECDrI2q789EKQZJob3x4Vnksi4M7.woff2",
+      "family": "Homemade Apple",
+      "path": "assets/fonts/ae4b17d39e93d228.woff2",
+      "bytes": 49968
+    },
+    {
+      "id": "c05f9b9fae8754a0",
+      "kind": "font",
+      "source": "https://fonts.gstatic.com/s/zalandosans/v3/FwZ67-Asy1Em_lq_aK3hpr-RrktWHD54lnesO2lsVvrnhgw8zPbXoT87PzkWYUMEgzhp.woff2",
+      "family": "Zalando Sans",
+      "path": "assets/fonts/c05f9b9fae8754a0.woff2",
+      "bytes": 27924
+    },
+    {
+      "id": "2a6ed50972528f3d",
+      "kind": "font",
+      "source": "https://fonts.gstatic.com/s/zalandosans/v3/FwZ67-Asy1Em_lq_aK3hpr-RrktWHD54lnesO2lsVvrnhgw8zPbXoT_cODkWYUMEgzhp.woff2",
+      "family": "Zalando Sans",
+      "path": "assets/fonts/2a6ed50972528f3d.woff2",
+      "bytes": 28732
+    },
+    {
+      "id": "1668a2273f3eb58d",
+      "kind": "font",
+      "source": "https://fonts.gstatic.com/s/zalandosans/v3/FwZ47-Asy1Em_lq_aK3hpr-7p3m1_EcrANmrLqEupLPVedRVp2x5pirzfDZXa0Imhihp69o.woff2",
+      "family": "Zalando Sans",
+      "path": "assets/fonts/1668a2273f3eb58d.woff2",
+      "bytes": 29264
+    },
+    {
+      "id": "f7b40e2bd2192539",
+      "kind": "font",
+      "source": "https://fonts.gstatic.com/s/zalandosans/v3/FwZ47-Asy1Em_lq_aK3hpr-7p3m1_EcrANmrLqEupLPVedRVp2x5pirzfNFQa0Imhihp69o.woff2",
+      "family": "Zalando Sans",
+      "path": "assets/fonts/f7b40e2bd2192539.woff2",
+      "bytes": 28064
+    },
+    {
+      "id": "73b51a4e355f266d",
+      "kind": "font",
+      "source": "https://framerusercontent.com/third-party-assets/fontshare/wf/ZINX7PW4XMYISLZAZKYY4QHYYHYNPKAV/Z54IGKTR4PBLA5KTYL3IDQZHFQPJJVNZ/6KBHT5NXCZVM6GHTPKGIR6DXZLQAYIFK.woff2",
+      "family": "Gambarino",
+      "path": "assets/fonts/73b51a4e355f266d.woff2",
+      "bytes": 16744
+    },
+    {
+      "id": "7393d1abac009ede",
+      "kind": "font",
+      "source": "https://framerusercontent.com/third-party-assets/fontshare/wf/OYB4CXKJQXKTNSLJMTDQOIVUL2V5EL7S/WYO2P7DQVV5RNXGMCUO2HL4RJP4VFUAS/6XPIMU23OJVRY676OG5YVJMWEHWICATX.woff2",
+      "family": "Switzer",
+      "path": "assets/fonts/7393d1abac009ede.woff2",
+      "bytes": 19564
+    },
+    {
+      "id": "7aecbe035c1e311e",
+      "kind": "font",
+      "source": "https://framerusercontent.com/third-party-assets/fontshare/wf/HBNTRIISA5MEXGL5WPYI7CV2HIWTDV3Q/YDPDINVT673XLXNSTMLG4JNCZZMVVNPN/Y7SCNZJOT2MW5ADSGOFLDGH4TNL4JCQY.woff2",
+      "family": "Switzer",
+      "path": "assets/fonts/7aecbe035c1e311e.woff2",
+      "bytes": 19432
+    },
+    {
+      "id": "0e11e659d3748263",
+      "kind": "font",
+      "source": "https://framerusercontent.com/third-party-assets/fontshare/wf/LVPXCMXCWY3V7PSXRMGRQUJDAS2DT47E/BPEVRT2HG7PPVVUS7A67MZQQZW6LR6A5/A7AS3UPAGLC7MDVC67SBNTE5FGF2Z2RG.woff2",
+      "family": "Switzer",
+      "path": "assets/fonts/0e11e659d3748263.woff2",
+      "bytes": 15604
+    },
+    {
+      "id": "d6e9293205708691",
+      "kind": "font",
+      "source": "https://framerusercontent.com/third-party-assets/fontshare/wf/QMRBNVYKDJEZ66DA22SPWH5EVVYACHCU/ZHMXHHA546NDNEHJN5RPZX5KISJY5CWF/C6VLICDGQWYKV6YT65TM5G3OVN4AOZBN.woff2",
+      "family": "Switzer",
+      "path": "assets/fonts/d6e9293205708691.woff2",
+      "bytes": 15836
+    },
+    {
+      "id": "ddd9595560c35725",
+      "kind": "font",
+      "source": "https://framerusercontent.com/third-party-assets/fontshare/wf/BLNB4FAQFNK56DWWNF7PMGTCOTZHOEII/ST3WKSSDMBK2MIQQO3MAVYWLF4FTOLFV/6IN5WOLRCYP4G4MOCOHOMXNON6Q7MDAR.woff2",
+      "family": "Switzer",
+      "path": "assets/fonts/ddd9595560c35725.woff2",
+      "bytes": 16728
+    },
+    {
+      "id": "bd2269f50517a24d",
+      "kind": "font",
+      "source": "https://framerusercontent.com/third-party-assets/fontshare/wf/XVUY2PHYBA6KMN4RMEMJPHQSTKCQ267G/UICOQA6KCSHFOSCPYDVVDNNCDKYFXHJB/O34WRFYO7JNWEBBA2LRV2XYRUSYXYDKH.woff2",
+      "family": "Switzer",
+      "path": "assets/fonts/bd2269f50517a24d.woff2",
+      "bytes": 15192
+    },
+    {
+      "id": "grain-0",
+      "kind": "texture",
+      "path": "assets/images/grain-0.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 36930
+    },
+    {
+      "id": "grain-1",
+      "kind": "texture",
+      "path": "assets/images/grain-1.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 36930
+    },
+    {
+      "id": "grain-2",
+      "kind": "texture",
+      "path": "assets/images/grain-2.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 36930
+    },
+    {
+      "id": "grain-3",
+      "kind": "texture",
+      "path": "assets/images/grain-3.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 36930
+    },
+    {
+      "id": "grain-4",
+      "kind": "texture",
+      "path": "assets/images/grain-4.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 36930
+    },
+    {
+      "id": "grain-5",
+      "kind": "texture",
+      "path": "assets/images/grain-5.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 36930
+    },
+    {
+      "id": "grain-6",
+      "kind": "texture",
+      "path": "assets/images/grain-6.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 36930
+    },
+    {
+      "id": "grain-7",
+      "kind": "texture",
+      "path": "assets/images/grain-7.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 36930
+    },
+    {
+      "id": "grain-8",
+      "kind": "texture",
+      "path": "assets/images/grain-8.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 36930
+    },
+    {
+      "id": "grain-9",
+      "kind": "texture",
+      "path": "assets/images/grain-9.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 36930
+    },
+    {
+      "id": "grain-10",
+      "kind": "texture",
+      "path": "assets/images/grain-10.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 36930
+    },
+    {
+      "id": "grain-11",
+      "kind": "texture",
+      "path": "assets/images/grain-11.webp",
+      "width": 192,
+      "height": 192,
+      "bytes": 36930
+    }
+  ]
+}
