@@ -73,7 +73,7 @@ cleanups.push(
   mountReveals(
     reduced,
     document.querySelectorAll(
-      "[data-reveal]:not(#about-me [data-reveal], #let-stalk [data-reveal])",
+      "[data-reveal]:not(#mywork [data-reveal], #about-me [data-reveal], #let-stalk [data-reveal])",
     ),
   ),
 );
