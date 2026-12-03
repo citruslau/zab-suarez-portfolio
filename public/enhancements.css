@@ -1,11 +1,17 @@
-/* Local behavior, accessibility, and the approved mobile corrections. */
+/* Local behavior, accessibility, and responsive portfolio layouts. */
 html {
+  cursor: default;
   scroll-behavior: smooth;
   scroll-padding-top: 60px;
 }
 body {
+  cursor: default;
   background: #fcfaf8;
   color: #0f0f0f;
+}
+/* Keep native text selection distinct from link, button, and ring cursors. */
+main :is(p, h1, h2, h3, h4, h5, h6, .site-footer):not(a *) {
+  cursor: text;
 }
 :root {
   --framer-viewport-height: 100svh;
@@ -28,13 +34,14 @@ button:focus-visible,
   position: fixed;
   inset: 0 0 auto;
   z-index: 50;
-  height: 64px;
+  height: 50px;
   padding: 12px;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
   color: #0f0f0f;
-  transition: color 0.4s ease;
+  background: #fcfaf8;
+  transition: color 0.4s ease, background-color 0.4s ease;
   pointer-events: none;
 }
 .site-header > * {
@@ -65,6 +72,7 @@ button:focus-visible,
 }
 .site-header.open {
   color: #fcfaf8;
+  background: #0f0f0f;
 }
 .roll {
   display: block;
@@ -112,19 +120,6 @@ button:focus-visible,
   visibility: visible;
   transition-delay: 0s;
   pointer-events: auto;
-}
-.menu-panel::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: url("assets/images/grain-0.webp") repeat;
-  opacity: 0.034;
-  /* The source grain sits in its own layer above the dark menu. */
-  mix-blend-mode: normal;
-}
-.menu-panel.open::after {
-  animation: grain-frames 1s steps(1, end) infinite;
 }
 .menu-panel nav {
   position: relative;
@@ -174,6 +169,26 @@ button:focus-visible,
     400 12px/1.5 Switzer,
     sans-serif;
   color: #132a13;
+}
+
+/* Roll the duplicate hero label and turn the arrow, as on the reference. */
+.framer-zondpg-container .framer-v0s9l8 > div,
+.framer-zondpg-container .framer-1hpb0x7 {
+  transition: transform 0.4s cubic-bezier(0.5, 0, 0.09, 1.02);
+}
+.framer-zondpg-container a:focus-visible .framer-v0s9l8 > div {
+  transform: translateY(-100%) !important;
+}
+.framer-zondpg-container a:focus-visible .framer-1hpb0x7 {
+  transform: rotate(-45deg) !important;
+}
+@media (hover: hover) and (pointer: fine) {
+  .framer-zondpg-container a:hover .framer-v0s9l8 > div {
+    transform: translateY(-100%) !important;
+  }
+  .framer-zondpg-container a:hover .framer-1hpb0x7 {
+    transform: rotate(-45deg) !important;
+  }
 }
 
 /* Slide the duplicate email through the source component's clipped row. */
@@ -283,12 +298,6 @@ button:focus-visible,
   pointer-events: none;
   will-change: transform;
 }
-@media (hover: hover) and (pointer: fine) {
-  .cursor-active,
-  .cursor-active * {
-    cursor: none !important;
-  }
-}
 .video-play {
   position: absolute;
   inset: 50% auto auto 50%;
@@ -331,6 +340,11 @@ button:focus-visible,
 .grain-texture {
   animation: grain-frames 1s steps(1, end) infinite;
 }
+/* One viewport texture covers the page, opaque header, and menu seamlessly. */
+#main [data-framer-name="Grain"] {
+  z-index: 60;
+  pointer-events: none;
+}
 @keyframes grain-frames {
   0% {
     background-image: url("assets/images/grain-0.webp");
@@ -370,12 +384,292 @@ button:focus-visible,
   }
 }
 
-/* The source component has a fixed 1000px width even on phones. */
+/* Constrain source media without changing the desktop gallery arrangement. */
 [data-framer-name="Whoosh Media Grid"] {
   max-width: 100%;
 }
 
-@container (max-width: 809px) {
+/* Requested desktop alignment, shared by all three project pages. */
+body[data-page]:not([data-page="home"]) .framer-1y1sxhf {
+  flex: none;
+  width: 93%;
+}
+body[data-page]:not([data-page="home"]) section[data-framer-name="Project overview"] {
+  width: min(100%, 1134px);
+}
+body[data-page]:not([data-page="home"]) .framer-q8p14q,
+body[data-page]:not([data-page="home"]) .framer-1o9tv33 {
+  width: min(100%, 693px);
+}
+
+@media (min-width: 1200px) {
+  body[data-page]:not([data-page="home"]) h1 {
+    --framer-font-size: 113px !important;
+  }
+  #mywork {
+    padding: 74px 12px;
+    gap: 99px;
+  }
+  #mywork h2 {
+    --framer-font-size: 107px;
+  }
+  #about-me {
+    gap: 0;
+  }
+  #about-me .framer-jgr3t {
+    height: 312px;
+  }
+  #about-me .framer-vag3es {
+    width: min(100%, 1108px);
+    height: auto;
+  }
+  #about-me .framer-131mhl6 {
+    height: 586px;
+  }
+  #let-stalk {
+    padding: 108px 12px;
+    gap: 25px;
+  }
+}
+
+/* Range queries also cover fractional CSS widths at browser zoom levels. */
+@media (width < 1200px) {
+  body {
+    --page-gutter: 24px;
+  }
+  .site-header {
+    height: 68px;
+    padding: 12px var(--page-gutter);
+    align-items: center;
+  }
+  .menu-toggle {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  .menu-panel {
+    padding-inline: var(--page-gutter);
+  }
+  .site-footer {
+    position: static;
+    width: 100%;
+    max-width: none;
+    padding: 0 var(--page-gutter) 24px;
+  }
+  #mywork,
+  #mywork .framer-1sctbm3,
+  #mywork .framer-qbm16a,
+  #mywork .framer-t2b5aq,
+  #mywork .framer-14pyv3 {
+    width: 100%;
+    min-width: 0;
+  }
+  #mywork {
+    padding: 64px var(--page-gutter);
+    gap: 32px;
+  }
+  #mywork .framer-1sctbm3 {
+    max-width: 578px;
+  }
+  #mywork .framer-qbm16a {
+    gap: 32px;
+  }
+  #mywork .framer-1vo7esb-container,
+  [data-framer-name="Other projects"] .framer-1nt2z7m-container {
+    flex: none;
+    width: 100%;
+    aspect-ratio: auto;
+  }
+  #mywork .framer-RAypU,
+  [data-framer-name="Other projects"] .framer-RAypU {
+    height: auto !important;
+  }
+  #mywork .framer-1mf2x5d,
+  [data-framer-name="Other projects"] .framer-1mf2x5d {
+    flex: none;
+    height: auto;
+    aspect-ratio: 3 / 2;
+  }
+  #about-me {
+    gap: 32px;
+    padding: 0 var(--page-gutter);
+  }
+  #about-me .framer-jgr3t,
+  #about-me .framer-vag3es {
+    width: 100%;
+    height: auto;
+  }
+  #about-me .framer-131mhl6 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: auto;
+    height: auto;
+    gap: 32px;
+    align-items: start;
+  }
+  #about-me .framer-s7bnyp,
+  #let-stalk .framer-1klbjnk {
+    display: none;
+  }
+  #about-me .framer-1vhv0lj {
+    grid-row: auto;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    max-height: none;
+    justify-self: center;
+  }
+  #about-me .framer-qgrmq9,
+  #about-me .framer-1a8vq1v,
+  #about-me .framer-65c5kf {
+    width: 100%;
+    min-width: 0;
+  }
+  #about-me p {
+    --framer-text-alignment: start !important;
+    --framer-line-height: 1.5em;
+  }
+  #let-stalk {
+    padding: 64px var(--page-gutter);
+    gap: 24px;
+  }
+  body[data-page]:not([data-page="home"]) .framer-n3r0oa {
+    padding: 100px var(--page-gutter) 40px;
+  }
+  body[data-page]:not([data-page="home"]) .framer-1lvio07-container {
+    width: min(100%, 920px);
+  }
+  body[data-page]:not([data-page="home"]) .framer-1u5fjkz {
+    height: 100%;
+  }
+  body[data-page]:not([data-page="home"]) section[data-framer-name="Project overview"] {
+    width: 100%;
+    padding: 0 var(--page-gutter) 40px;
+  }
+  body[data-page]:not([data-page="home"]) .framer-maumwj {
+    padding-bottom: 0;
+  }
+  body[data-page]:not([data-page="home"]) .framer-1mscd9p {
+    display: block;
+  }
+  body[data-page]:not([data-page="home"]) .framer-kkyk7i {
+    max-width: 693px;
+    gap: 12px;
+  }
+  body[data-page]:not([data-page="home"]) [data-framer-name="Gallery"] {
+    padding: 0 var(--page-gutter);
+  }
+  body[data-page]:not([data-page="home"]) [data-framer-name="Other projects"] {
+    padding: 64px var(--page-gutter);
+  }
+  body[data-page]:not([data-page="home"]) .framer-1478mwm {
+    width: 100%;
+    gap: 32px;
+  }
+}
+
+@media (810px <= width < 1200px) {
+  body[data-page]:not([data-page="home"]) h1 {
+    --framer-font-size: 96px !important;
+  }
+  body[data-page="home"] h1 {
+    --framer-font-size: min(170px, 15vw) !important;
+  }
+  body[data-page="home"] .framer-128w1ck {
+    padding-inline: var(--page-gutter);
+  }
+  body[data-page="home"] .framer-gvohpj-container {
+    left: 0;
+    right: 0;
+  }
+  #about-me h2 {
+    --framer-font-size: clamp(48px, 6.5vw, 72px);
+  }
+}
+
+@media (width < 810px) {
+  body {
+    --page-gutter: 20px;
+  }
+  body[data-page="home"] .framer-128w1ck {
+    min-height: 0;
+    height: auto;
+    padding: 88px var(--page-gutter) 0;
+    gap: 24px;
+  }
+  body[data-page="home"] .framer-1mwoiwh {
+    display: contents;
+  }
+  body[data-page="home"] .framer-1ydl0jw {
+    width: 100%;
+    white-space: normal;
+    order: 0;
+  }
+  body[data-page="home"] h1 {
+    --framer-font-size: clamp(32px, 12.5vw, 100px) !important;
+    --framer-line-height: 1.6em !important;
+  }
+  body[data-page="home"] .framer-gvohpj-container {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: clamp(220px, 60vw, 320px);
+    order: 1;
+  }
+  body[data-page="home"] .framer-1l1jfd6 {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+    padding-bottom: 0;
+    order: 2;
+    width: 100%;
+  }
+  body[data-page="home"] .framer-ymi3pp,
+  body[data-page="home"] .framer-zondpg-container {
+    flex: none;
+    width: 100%;
+  }
+  body[data-page="home"] .framer-1kwjn48 {
+    display: none;
+  }
+  body[data-page="home"] .framer-ymi3pp p {
+    --framer-font-size: 18px;
+    max-width: 34em;
+  }
+  .ring-scale {
+    transform: scale(0.35);
+  }
+  #mywork h2,
+  #about-me h2,
+  [data-framer-name="Other projects"] h2 {
+    --framer-font-size: 48px;
+    --framer-line-height: 1.05em;
+  }
+  #about-me .framer-131mhl6 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #about-me p,
+  body[data-page]:not([data-page="home"]) .framer-kkyk7i p {
+    --framer-font-size: 16px;
+    --framer-line-height: 1.5em;
+  }
+  #let-stalk .framer-1gfaamq p {
+    --framer-font-size: clamp(24px, 6vw, 32px);
+  }
+  body[data-page]:not([data-page="home"]) h1 {
+    --framer-font-size: clamp(40px, 11vw, 52px) !important;
+    --framer-line-height: 1.05em !important;
+  }
+  body[data-page]:not([data-page="home"]) .framer-1y1sxhf {
+    width: 100%;
+  }
+  body[data-page]:not([data-page="home"]) .framer-n3r0oa {
+    padding: 88px var(--page-gutter) 32px;
+  }
+  body[data-page]:not([data-page="home"]) section[data-framer-name="Project overview"] {
+    padding-bottom: 32px;
+  }
+  body[data-page]:not([data-page="home"]) .framer-1478mwm {
+    grid-template-columns: minmax(0, 1fr);
+  }
   .wmg-auto-row {
     flex-direction: column;
     width: 100% !important;
@@ -383,82 +677,12 @@ button:focus-visible,
   .wmg-auto-row > .wmg-tile {
     flex: none !important;
     width: 100%;
-    aspect-ratio: 3 / 2 !important;
-  }
-  .wmg-tile > img,
-  .wmg-tile > video {
-    height: 100% !important;
-  }
-}
-
-@media (min-width: 810px) and (max-width: 1099px) {
-  .framer-8vgjp h1 {
-    --framer-font-size: min(170px, 15vw) !important;
-  }
-}
-
-@media (max-width: 809px) {
-  .framer-8vgjp .framer-128w1ck {
-    min-height: 100svh;
-    height: auto;
-    padding-top: 88px;
-    gap: 20px;
-  }
-  .framer-8vgjp .framer-1mwoiwh {
-    width: 100%;
-    gap: 24px;
-  }
-  .framer-8vgjp .framer-1ydl0jw {
-    width: 100%;
-    white-space: normal;
-  }
-  .framer-8vgjp h1 {
-    --framer-font-size: clamp(32px, 13.5vw, 108px) !important;
-    --framer-line-height: 1.6em !important;
-  }
-  .framer-8vgjp .framer-gvohpj-container {
-    position: relative;
-    inset: auto;
-    width: 100%;
-    height: 280px;
-    order: 1;
-  }
-  .framer-8vgjp .framer-1l1jfd6 {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 24px;
-    padding-bottom: 24px;
-  }
-  .framer-8vgjp .framer-ymi3pp,
-  .framer-8vgjp .framer-zondpg-container {
-    flex: none;
-    width: 100%;
-  }
-  .framer-8vgjp .framer-1kwjn48 {
-    display: none;
-  }
-  .framer-8vgjp .framer-ymi3pp p {
-    --framer-font-size: 18px;
-    max-width: 34em;
-  }
-  .framer-8vgjp .framer-1mwoiwh {
-    display: contents;
-  }
-  .framer-8vgjp .framer-1ydl0jw {
-    order: 0;
-  }
-  .framer-8vgjp .framer-1l1jfd6 {
-    order: 2;
-    width: 100%;
-  }
-  .ring-scale {
-    transform: scale(0.35);
   }
   .menu-panel {
-    padding-top: 130px;
+    padding-top: 100px;
   }
   .menu-link-roll {
-    font-size: clamp(44px, 12vw, 72px);
+    font-size: clamp(40px, 10vw, 72px);
   }
   .menu-panel nav > a {
     gap: 16px;
@@ -470,6 +694,20 @@ button:focus-visible,
   .fallback-nav {
     gap: 12px;
     font-size: 14px;
+  }
+}
+
+/* Hover previews must not blur the primary image on touch screens. */
+@media (hover: none), (pointer: coarse) {
+  #mywork .framer-16ck6mz,
+  #mywork .project-preview-active .framer-16ck6mz,
+  [data-framer-name="Other projects"] .framer-16ck6mz {
+    filter: none !important;
+    -webkit-filter: none !important;
+  }
+  #mywork .framer-1i8q6qw,
+  [data-framer-name="Other projects"] .framer-1i8q6qw {
+    display: none;
   }
 }
 

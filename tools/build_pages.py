@@ -84,6 +84,9 @@ def build(name):
     (PUBLIC/('home.css' if home else 'projects.css')).write_text(css,encoding='utf-8')
     build_gallery(page)
     root=page.select_one('#main')
+    if home:
+        # Keep the approved copy even when rebuilding an older source snapshot.
+        root.select_one('#mywork h2').string='my work'
     for key in list(root.attrs):
         if key!='id':del root[key]
     for element in root.select('script,style,#template-overlay,#overlay'):

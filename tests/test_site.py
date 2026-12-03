@@ -8,7 +8,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / 'public'
-PAGES = {'index.html': ('Zab Suarez', 'my works', 'Let’s talk'),
+PAGES = {'index.html': ('Zab Suarez', 'my work', 'Let’s talk'),
          'projects/layout-designs/index.html': ('Layout Designs', 'Other projects'),
          'projects/event-photography/index.html': ('Event photography', 'Other projects'),
          'projects/video-documentation/index.html': ('Video Documentation', 'Other projects')}
@@ -58,6 +58,11 @@ class DeploymentTests(unittest.TestCase):
                 self.assertIn('© 2026 Zab Suarez. All rights reserved.', text)
                 self.assertNotIn('Made in Framer', text)
                 self.assertEqual(1, sum(tag == 'h1' for tag, _ in page.tags))
+
+    def test_work_heading_is_singular(self):
+        page = Page((PUBLIC / 'index.html').read_text(encoding='utf-8'))
+        self.assertIn('my work', page.text)
+        self.assertFalse(any('my works' in text for text in page.text))
 
     def test_all_page_and_stylesheet_references_resolve(self):
         files = [PUBLIC / path for path in PAGES]
