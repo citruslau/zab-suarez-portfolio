@@ -4,6 +4,18 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 60px;
 }
+/* Hide the scrollbar chrome without disabling wheel, touch, or keyboard scroll. */
+html,
+body,
+.menu-panel {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+.menu-panel::-webkit-scrollbar {
+  display: none;
+}
 body {
   cursor: default;
   background: #fcfaf8;
@@ -15,6 +27,8 @@ main :is(p, h1, h2, h3, h4, h5, h6, .site-footer):not(a *) {
 }
 :root {
   --framer-viewport-height: 100svh;
+  --site-header-height: 50px;
+  --page-gutter: 12px;
 }
 button,
 a,
@@ -34,7 +48,7 @@ button:focus-visible,
   position: fixed;
   inset: 0 0 auto;
   z-index: 50;
-  height: 50px;
+  height: var(--site-header-height);
   padding: 12px;
   display: flex;
   align-items: flex-start;
@@ -423,22 +437,31 @@ body[data-page]:not([data-page="home"]) .framer-1o9tv33 {
     width: min(100%, 1108px);
     height: auto;
   }
+  #about-me h2 {
+    --framer-font-size: 88px;
+    --framer-line-height: 1em;
+  }
   #about-me .framer-131mhl6 {
     height: 586px;
   }
-  #let-stalk {
-    padding: 108px 12px;
-    gap: 25px;
+  #about-me .framer-1vhv0lj {
+    max-height: 94%;
+  }
+  #about-me .framer-qgrmq9,
+  #about-me .framer-65c5kf {
+    width: 358px;
   }
 }
 
 /* Range queries also cover fractional CSS widths at browser zoom levels. */
 @media (width < 1200px) {
+  :root {
+    --site-header-height: 68px;
+  }
   body {
     --page-gutter: 24px;
   }
   .site-header {
-    height: 68px;
     padding: 12px var(--page-gutter);
     align-items: center;
   }
@@ -526,10 +549,6 @@ body[data-page]:not([data-page="home"]) .framer-1o9tv33 {
   #about-me p {
     --framer-text-alignment: start !important;
     --framer-line-height: 1.5em;
-  }
-  #let-stalk {
-    padding: 64px var(--page-gutter);
-    gap: 24px;
   }
   body[data-page]:not([data-page="home"]) .framer-n3r0oa {
     padding: 100px var(--page-gutter) 40px;
@@ -646,10 +665,15 @@ body[data-page]:not([data-page="home"]) .framer-1o9tv33 {
   #about-me .framer-131mhl6 {
     grid-template-columns: minmax(0, 1fr);
   }
-  #about-me p,
   body[data-page]:not([data-page="home"]) .framer-kkyk7i p {
     --framer-font-size: 16px;
     --framer-line-height: 1.5em;
+  }
+  #about-me p {
+    --framer-font-size: 12.5px;
+    --framer-line-height: 1.5em;
+    text-align: justify;
+    text-wrap: wrap;
   }
   #let-stalk .framer-1gfaamq p {
     --framer-font-size: clamp(24px, 6vw, 32px);
@@ -708,6 +732,44 @@ body[data-page]:not([data-page="home"]) .framer-1o9tv33 {
   #mywork .framer-1i8q6qw,
   [data-framer-name="Other projects"] .framer-1i8q6qw {
     display: none;
+  }
+}
+
+/* The homepage ends with a complete contact screen beneath the fixed header. */
+#let-stalk {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(min-content, 1fr) auto;
+  align-content: stretch;
+  align-items: stretch;
+  min-height: calc(100svh - var(--site-header-height));
+  height: auto;
+  padding: 32px var(--page-gutter) 20px;
+  gap: 24px;
+}
+#let-stalk .contact-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  width: 100%;
+  gap: 25px;
+}
+#let-stalk .framer-1dxys8b {
+  max-height: max(48px, calc(100svh - var(--site-header-height) - 180px));
+}
+#let-stalk .site-footer {
+  position: static;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  padding-inline-end: max(0px, calc(20px - var(--page-gutter)));
+}
+@media (width < 1200px) {
+  #let-stalk .contact-content {
+    gap: 24px;
   }
 }
 

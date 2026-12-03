@@ -69,6 +69,14 @@ cleanups.push(
   mountProjectPreviews(document.querySelectorAll("#mywork .framer-RAypU"), reduced),
 );
 
+// The hero's entrance belongs to the first view, never a scroll back to it.
+document
+  .querySelectorAll(
+    'body[data-page="home"] [data-framer-name="Hero section"] [data-reveal]',
+  )
+  .forEach((element) => {
+    element.dataset.revealInitialOnly = "";
+  });
 cleanups.push(
   mountReveals(
     reduced,

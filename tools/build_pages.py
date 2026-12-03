@@ -142,7 +142,17 @@ def build(name):
     if not home:
         heading=root.select_one('h1')
         if heading:heading.parent['data-reveal']='';heading.parent['data-delay']='0.1'
-    root.select_one('main').append(BeautifulSoup('<footer class="site-footer">© 2026 Zab Suarez. All rights reserved.</footer>','html.parser'))
+    footer=BeautifulSoup('<footer class="site-footer">© 2026 Zab Suarez. All rights reserved.</footer>','html.parser').footer
+    if home:
+        contact=root.select_one('#let-stalk')
+        spacer=contact.select_one('.framer-1klbjnk')
+        if spacer:spacer.decompose()
+        content=page.new_tag('div',attrs={'class':'contact-content'})
+        for child in list(contact.contents):content.append(child.extract())
+        contact.append(content)
+        contact.append(footer)
+    else:
+        root.select_one('main').append(footer)
     templates=page.select_one('#svg-templates')
     body=str(root)+(str(templates) if templates else '')
     # Link to the local shared scripts. The watchdog leaves content usable if

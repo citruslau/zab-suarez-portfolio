@@ -3,15 +3,27 @@ export function mountReveals(
   elements,
   Observer = IntersectionObserver,
 ) {
-  const animations = new Set();
+  const animations = new Map();
+  function show(target) {
+    reveal.unobserve(target);
+    const animation = animations.get(target);
+    animations.delete(target);
+    target.style.opacity = "1";
+    target.style.transform = "none";
+    animation?.cancel();
+  }
   const reveal = new Observer(
     (entries) => {
       for (const { target, isIntersecting } of entries) {
-        if (!isIntersecting) continue;
+        const initialOnly = target.dataset.revealInitialOnly !== undefined;
+        if (!isIntersecting) {
+          if (initialOnly) show(target);
+          continue;
+        }
+        if (animations.has(target)) continue;
         reveal.unobserve(target);
         if (reduced.matches) {
-          target.style.opacity = "1";
-          target.style.transform = "none";
+          show(target);
           continue;
         }
         const animation = target.animate(
@@ -26,19 +38,25 @@ export function mountReveals(
             fill: "both",
           },
         );
-        animations.add(animation);
+        animations.set(target, animation);
         animation.finished
-          .then(() => {
-            animations.delete(animation);
-            target.style.opacity = "1";
-            target.style.transform = "none";
-            animation.cancel();
-          })
+          .then(() => show(target))
           .catch(() => {});
       }
     },
     { threshold: 0.01 },
   );
+  const view = elements[0]?.ownerDocument?.defaultView;
+  let previousScroll = view?.scrollY;
+  function scroll() {
+    if (view.scrollY === previousScroll) return;
+    previousScroll = view.scrollY;
+    // Actual scrolling ends initial hero entrances; animated clipping does not.
+    animations.forEach((animation, target) => {
+      if (target.dataset.revealInitialOnly !== undefined) show(target);
+    });
+  }
+  view?.addEventListener("scroll", scroll, { passive: true });
   elements.forEach((target) => {
     if (!reduced.matches) {
       target.style.opacity = ".001";
@@ -59,6 +77,7 @@ export function mountReveals(
   reduced.addEventListener("change", motionChange);
   return () => {
     reveal.disconnect();
+    view?.removeEventListener("scroll", scroll);
     reduced.removeEventListener("change", motionChange);
     animations.forEach((a) => a.cancel());
   };

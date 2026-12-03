@@ -64,6 +64,17 @@ class DeploymentTests(unittest.TestCase):
         self.assertIn('my work', page.text)
         self.assertFalse(any('my works' in text for text in page.text))
 
+    def test_home_contact_contains_heading_email_and_copyright(self):
+        source = (PUBLIC / 'index.html').read_text(encoding='utf-8')
+        contact = re.search(r'<section\b[^>]*\bid="let-stalk"[^>]*>(.*?)</section>', source, re.S)
+        self.assertIsNotNone(contact)
+        page = Page(contact.group(1))
+        self.assertEqual(1, sum(tag == 'footer' for tag, _ in page.tags))
+        self.assertEqual(1, sum(tag == 'h2' for tag, _ in page.tags))
+        self.assertEqual(1, sum(tag == 'a' and attrs.get('href') == 'mailto:suarezzab@gmail.com'
+                                for tag, attrs in page.tags))
+        self.assertIn('© 2026 Zab Suarez. All rights reserved.', ''.join(page.text))
+
     def test_all_page_and_stylesheet_references_resolve(self):
         files = [PUBLIC / path for path in PAGES]
         files += list(PUBLIC.rglob('*.css'))

@@ -6,7 +6,6 @@ export function mountRing(region, reduced) {
   const rotator = region.querySelector(".ring-rotator");
   const scale = region.querySelector(".ring-scale");
   const anchor = region.querySelector(".ring-anchor");
-  const origin = scrollY;
   let visible = true,
     previous = 0,
     frame;
@@ -28,7 +27,8 @@ export function mountRing(region, reduced) {
     previous = now;
     if (visible && !document.hidden) {
       rotator.style.transform = `rotateY(${model.step(dt, now, reduced.matches)}deg)`;
-      anchor.style.transform = `translateY(${reduced.matches ? 0 : (scrollY - origin) * 0.2}px)`;
+      // A restored scroll position must not become the hero's starting point.
+      anchor.style.transform = `translateY(${reduced.matches ? 0 : scrollY * 0.2}px)`;
     }
     frame = requestAnimationFrame(draw);
   }
