@@ -416,6 +416,22 @@ body[data-page]:not([data-page="home"]) .framer-1o9tv33 {
   width: min(100%, 693px);
 }
 
+/* Fit the hero composition to laptop windows as well as wider desktops. */
+@media (width >= 810px) {
+  body[data-page="home"] .framer-128w1ck {
+    height: 100svh;
+    min-height: 600px;
+    padding-top: clamp(64px, 10svh, 80px);
+  }
+  body[data-page="home"] h1 {
+    --framer-font-size: min(170.88px, 10vw, 19svh) !important;
+  }
+  body[data-page="home"] .framer-gvohpj-container {
+    height: min(440px, 50svh);
+    top: calc(54.125% - min(220px, 25svh));
+  }
+}
+
 @media (min-width: 1200px) {
   body[data-page]:not([data-page="home"]) h1 {
     --framer-font-size: 113px !important;
@@ -590,7 +606,7 @@ body[data-page]:not([data-page="home"]) .framer-1o9tv33 {
     --framer-font-size: 96px !important;
   }
   body[data-page="home"] h1 {
-    --framer-font-size: min(170px, 15vw) !important;
+    --framer-font-size: min(170px, 15vw, 19svh) !important;
   }
   body[data-page="home"] .framer-128w1ck {
     padding-inline: var(--page-gutter);
